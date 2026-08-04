@@ -860,7 +860,7 @@ export default function App() {
             <div className="page">
               <div className="banner">
                 <h2>Тавтай морилно уу, {user?.givenName}!</h2>
-                <p>Мориныхоо насны ангиллыг сонгоод бүртгэлийг эхлүүлнэ үү. Дугаар шууд баталгаажина; бүртгэлээ дуусгасны дараа төлбөрийн мэдээллийг харах болно.</p>
+                <p>Морио нэг нэгээр нь бүртгүүлээрэй. Бүх мориио бүртгэж дуусаад нэг мөр төлбөрөө шилжүүлээрэй.</p>
                 <div className="stats-row">
                   <div className="stat-card"><div className="stat-val">{myHorses.length}</div><div className="stat-label">Миний морь</div></div>
                   <div className="stat-card"><div className="stat-val">{totalCount}</div><div className="stat-label">Нийт бүртгэл</div></div>
